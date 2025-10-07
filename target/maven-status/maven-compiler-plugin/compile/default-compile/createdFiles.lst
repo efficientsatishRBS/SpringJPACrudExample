@@ -1,0 +1,9 @@
+com/practice/spring/crud/exceptions/ResourceNotFoundException.class
+com/practice/spring/crud/service/MovieCrudService.class
+com/practice/spring/crud/globalexceptionhandler/GlobalExceptionHandler.class
+com/practice/spring/crud/repository/MovieRepository.class
+com/practice/spring/crud/enums/MovieType.class
+com/practice/spring/crud/controller/MovieController.class
+com/practice/spring/crud/dto/ApiError.class
+com/practice/spring/crud/MovieMainApplication.class
+com/practice/spring/crud/model/Movie.class

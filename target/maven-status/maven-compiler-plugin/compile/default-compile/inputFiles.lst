@@ -1,0 +1,9 @@
+/Users/satish/repo/SpringJPACrudExample/src/main/java/com/practice/spring/crud/MovieMainApplication.java
+/Users/satish/repo/SpringJPACrudExample/src/main/java/com/practice/spring/crud/controller/MovieController.java
+/Users/satish/repo/SpringJPACrudExample/src/main/java/com/practice/spring/crud/dto/ApiError.java
+/Users/satish/repo/SpringJPACrudExample/src/main/java/com/practice/spring/crud/enums/MovieType.java
+/Users/satish/repo/SpringJPACrudExample/src/main/java/com/practice/spring/crud/exceptions/ResourceNotFoundException.java
+/Users/satish/repo/SpringJPACrudExample/src/main/java/com/practice/spring/crud/globalexceptionhandler/GlobalExceptionHandler.java
+/Users/satish/repo/SpringJPACrudExample/src/main/java/com/practice/spring/crud/model/Movie.java
+/Users/satish/repo/SpringJPACrudExample/src/main/java/com/practice/spring/crud/repository/MovieRepository.java
+/Users/satish/repo/SpringJPACrudExample/src/main/java/com/practice/spring/crud/service/MovieCrudService.java
